@@ -70,7 +70,7 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;height:6
 <div><b>$15M+</b><span>in sales across my own brands</span></div>
 <div><b>50+</b><span>brands manufactured for, with a global reach</span></div>
 <div><b>15+</b><span>supplement brands launched</span></div>
-<div><b>3</b><span>UK market firsts in supplements</span></div>
+<div><b id="yrs">18</b><span>years in the supplement industry</span></div>
 </div></section>
 
 <style>
@@ -225,6 +225,7 @@ const tl=[
 ];
 document.getElementById('tl').innerHTML=tl.map(([y,t,d])=>`<div><span>${y}</span><div style="display:block;padding:0;border:0"><h3>${t}</h3><p>${d}</p></div></div>`).join('');
 document.getElementById('yr').textContent=new Date().getFullYear();
+document.getElementById('yrs').textContent=new Date().getFullYear()-2008;
 }
 </script>
 </body>
