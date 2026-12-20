@@ -201,9 +201,9 @@ const brands=[
 document.getElementById('brands').innerHTML=brands.map(([u,t,d,h])=>{const k=h?`<p class="ks"><b>Key sellers:</b> ${h}</p>`:'';return u?`<a class="bl" href="${u}.html"><h3>${t}</h3><p>${d}</p>${k}<span>View brand &rarr;</span></a>`:`<div class="bl"><h3>${t}</h3><p>${d}</p>${k}</div>`}).join('');
 const tl=[
 ["2008 to present","Managing Director and Chief Formulator, JSML Global","UK supplement manufacturer making capsules, powders and liquids for its own brands and for contract manufacturing clients."],
-["Brand owner","PNI, NTRL Health Co, Pure Labs, German Pharma, Neutra Labs, Muscle Geek","Built and ran brands from health to hardcore performance, selling through Shopify, Amazon, eBay and wholesale in the UK and US."],
-["CPG","Muscle Geek high-protein peanut butter","Took a protein food product into the mainstream consumer packaged goods space."],
-["Retail","Owner, Fitness Factory Group","Owned and operated four sports supplement stores, then sold the business. Hands-on retail experience of what sells off the shelf."]
+["2008 to 2024","Owner and operator, Fitness Factory Health & Fitness Stores","Owned and operated four sports supplement stores. Hands-on retail experience of what sells off the shelf."],
+["2012 to present","Brand owner","PNI, NTRL Health Co, Pure Labs, German Pharma, Neutra Labs, Muscle Geek, Hot Body Club and Kodiak Peptides. Built and scaled brands from everyday health to hardcore performance, selling through Shopify, Amazon, eBay and wholesale in the UK and international markets."],
+["CPG","Muscle Geek high-protein peanut butter","Took a protein food product into the mainstream consumer packaged goods space."]
 ];
 document.getElementById('tl').innerHTML=tl.map(([y,t,d])=>`<div><span>${y}</span><div style="display:block;padding:0;border:0"><h3>${t}</h3><p>${d}</p></div></div>`).join('');
 document.getElementById('yr').textContent=new Date().getFullYear();
